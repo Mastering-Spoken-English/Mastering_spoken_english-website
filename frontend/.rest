@@ -1,0 +1,119 @@
+# eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTksInVzZXJuYW1lIjoiaW5kcmFoaXJvIiwicm9sZSI6IkVtcGxveWVlIiwiaWF0IjoxNzUwNjA1NzEwLCJleHAiOjE3NTA2MDkzMTB9.VlaSwDvORSA7eaKp4sW9ViGjwOf0T1X8CkAdcyaBOEE
+# eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTksInVzZXJuYW1lIjoiaW5kcmFoaXJvIiwicm9sZSI6IkVtcGxveWVlIiwiaWF0IjoxNzUwNjA1NzEwLCJleHAiOjE3NTA2MDkzMTB9.VlaSwDvORSA7eaKp4sW9ViGjwOf0T1X8CkAdcyaBOEE
+###
+GET https://spoken-english-lms-backend.vercel.app/api/user/data
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTQxNTc2NDYsImZ2YSI6WzMsLTFdLCJpYXQiOjE3NTQxNTc1ODYsImlzcyI6Imh0dHBzOi8vY2FzdWFsLWRvZ2Zpc2gtODIuY2xlcmsuYWNjb3VudHMuZGV2IiwibmJmIjoxNzU0MTU3NTc2LCJzaWQiOiJzZXNzXzMwazJoZGI5TTB4NVV2dkc4UTN6WXZhNTVVaSIsInN1YiI6InVzZXJfMzBnand1RXVldmZQdHN3VnoycVBQRnNOb1pQIiwidiI6Mn0.c61NlF0q-NtRIQldT3MK3XdLcJA68elIHj2-JYRYNtiESJd-oFtNRrxxJogYaY9aHhSJHaj1ogJqtiHdVVZ56J03t8PHxX-c3xWA1aXTrCLDgp0tEqjVWvVe08kpP0zk28YKeA7PkMjEO9RMpjBsr-ZgvMDuPl8uOPBj0n1axh-VgxuiMiL_sBDn9Pw2kMhLO4ZVlvpefj1ENwH42mygP4xREOBcWFx33EmUfVw2UrUNS9O0sOTWN1p_cYQLSaqnPgP5DYJXlI9b91rPCagA0Wi-Bs7RyoKFyHB2tvNR0fMSf0quoB8XWiY2FMmE5V3ai-Vz8LUMyRnWPjnDeEfCJg
+
+###
+GET https://spoken-english-lms-backend.vercel.app/api/course/all
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTQyMjQwNTAsImZ2YSI6WzYyMCwtMV0sImlhdCI6MTc1NDIyMzk5MCwiaXNzIjoiaHR0cHM6Ly9jYXN1YWwtZG9nZmlzaC04Mi5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQyMjM5ODAsInNpZCI6InNlc3NfMzBsMEpXM2hyR240UzlreU1ySExUVmxvbWlCIiwic3ViIjoidXNlcl8zMGpaNEt4RXRGUlpFb1hQbFlrMVNwMmt1SWciLCJ2IjoyfQ.TNv15SjbZC-Flu5Nu1DJOJMYccScKxxjKIbi8oz6LY2VARbMub_wqS61m4KYng6BO325P46eGtXcuLZ06pyMeiOai_WYiKmc1ApwlJCgJFY-m25CjuuGKMePIXHryRcj3Gn76Qy3omqGRL-5DmMCaDoDfJKYhBK8VbQerVSwi2SMCbm0P6ncHd_r3QDNJK4sBoq_53dY3Pt4Xmk_b9bg_mwUSdM0C06MfJh85BMlfn4EsRkPYxWrpIlEyFAJUP8Wxt14S1dfCe1b6VYHMC_0AhCAos-1mJG8MqX0VPUooEY1G_tPGEph-YxYXPR0cSKcgAiaXcFJitCZjJReZdl7KA
+###
+GET https://spoken-english-lms-backend.vercel.app/api/educator/dashboard
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTQxNTc4MjksImZ2YSI6WzYsLTFdLCJpYXQiOjE3NTQxNTc3NjksImlzcyI6Imh0dHBzOi8vY2FzdWFsLWRvZ2Zpc2gtODIuY2xlcmsuYWNjb3VudHMuZGV2IiwibmJmIjoxNzU0MTU3NzU5LCJzaWQiOiJzZXNzXzMwazJoZGI5TTB4NVV2dkc4UTN6WXZhNTVVaSIsInN1YiI6InVzZXJfMzBnand1RXVldmZQdHN3VnoycVBQRnNOb1pQIiwidiI6Mn0.GWpSA5bzxJL-ABCh_a_XDgJr1oAIM3DTypRrSZ8dnZc0gaQB7TsLRAYM6mkRzTViyyDEDGFxXyzZhw7AfXRCpMyNmHR2hrhJUGEXWvXKHZpiXMYCRJ6nheEZ2zJRtcYjpXUtgpuDy5Pu7YSP6Vt0KPQSqZVUG6IcnPPoWlsftBlU-HhbvS--e7WdywEGVtOMwbb4kEmpdbY_GB04nYMvwp8hyDU8CcnTvpF1ApkH4o35qMUiCONUORCA38wf4LKPH7QrnmAezgtc5AqP9Zn6PPuHpAxL4JIQn1-DueexSuEpEpUkFXJmbv03oDBAIRfIVRtKjYxWX-WmhkZ4LZWkTQ
+
+###
+GET https://spoken-english-lms-backend.vercel.app/api/educator/update-role
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTQyMjI1NDksImZ2YSI6WzEwODUsLTFdLCJpYXQiOjE3NTQyMjI0ODksImlzcyI6Imh0dHBzOi8vY2FzdWFsLWRvZ2Zpc2gtODIuY2xlcmsuYWNjb3VudHMuZGV2IiwibmJmIjoxNzU0MjIyNDc5LCJzaWQiOiJzZXNzXzMwazJoZGI5TTB4NVV2dkc4UTN6WXZhNTVVaSIsInN1YiI6InVzZXJfMzBnand1RXVldmZQdHN3VnoycVBQRnNOb1pQIiwidiI6Mn0.mAAL-mV9AbQAgp9Hvcc7HNQnNZKIxgEQQT760DpQT1T426gVQ18LhiI2e4jo1_MJJlOqcANMX_IUWZS21lla7upvPf7gCieBsP3C8Yyndf9i37IRqWBBaqPq6roNNx4Zk7t8SzVPCU_MiL3465F_YoGEeyMo3YJvXHux1OE05HGMkUElLVfAFviDTzmOFOn2epJKlnzoJv0mfvpQ1cDDJYACbbEiJakRqIjhPnC_wBy_RMyUVGhSXig6rAD1FtwKbxRi6s4_3pS2Y6109Pzd_cbrdbfn04BQWigytogvgXxZhBfDpt12UzytD2mTd6itxKSAY-Kz-l_B0y8UjNu7hA
+
+
+###
+
+### Add Course with Image Upload
+POST https://4fmlb4jc-5000.inc1.devtunnels.ms/api/educator/add-course
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTUyNzIzMTEsImZ2YSI6WzM2NywtMV0sImlhdCI6MTc1NTI3MjI1MSwiaXNzIjoiaHR0cHM6Ly9jYXN1YWwtZG9nZmlzaC04Mi5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTUyNzIyNDEsInNpZCI6InNlc3NfMzFKbGx3a0pUWHJ5UlJNVzVoOWxaUVczVTV2Iiwic3ViIjoidXNlcl8zMGdqd3VFdWV2ZlB0c3dWejJxUFBGc05vWlAiLCJ2IjoyfQ.EtdGRPBZ8Orz-RtjLSY3RQqF0Q6rua5l40TzIdaaCex0TBolSbiw2mFy7Gxd6qO-WoXwk3ZOYXTFxDxW-RVafQZUyZ1_HhLUau-aCVzAFzJ7yR0DrEq0-v95uRKqytyF3Kvx4YL-TXAbZzU6hvFBpabfv2NptyP0hIKeoHDSGmZKOFDbBaayQ8kGFJavw9CqROH-sBpQUX5mTowReOvaEO8k2hlITubvL5YISfxpI0kuqDewntBHb0JvtiwFKURWewIDkYzYFvCcV-w4JdfIZypLV1fbs7dHwslNkVTjkTVfV6wY9KPV5St_i6xrm96S7xKrwn1kaWgKNpvpR-tCuw
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="courseData"
+
+{
+  "courseTitle": "Advanced React",
+  "courseDescription": "Deep dive into React hooks, context, and performance.",
+  "coursePrice": 59.99,
+  "discount": 10
+}
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="image"; filename="logo.jpg"
+Content-Type: image/jpeg
+
+< ./src/assets/logo.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+
+### 
+POST https://4fmlb4jc-5000.inc1.devtunnels.ms/api/educator/add-course
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="courseData"
+
+{
+  "courseTitle": "Advanced React",
+  "courseDescription": "Deep dive into React hooks, context, and performance.",
+  "coursePrice": 59.99,
+  "discount": 10,
+  "videoUrl": "https://www.youtube.com/watch?v=8wk5qXtlAcE"
+}
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="image"; filename="logo.jpg"
+Content-Type: image/jpeg
+
+< ./src/assets/logo.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+###   
+POST https://4fmlb4jc-5000.inc1.devtunnels.ms/api/educator/add-course
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTUyNzI5MDMsImZ2YSI6WzM3NywtMV0sImlhdCI6MTc1NTI3Mjg0MywiaXNzIjoiaHR0cHM6Ly9jYXN1YWwtZG9nZmlzaC04Mi5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTUyNzI4MzMsInNpZCI6InNlc3NfMzFKbGx3a0pUWHJ5UlJNVzVoOWxaUVczVTV2Iiwic3ViIjoidXNlcl8zMGdqd3VFdWV2ZlB0c3dWejJxUFBGc05vWlAiLCJ2IjoyfQ.jk-UzOGBzYvksxljtF8XVLlO-_lyJQOrC4tdTMec1nzoCa4RjGK6yniJO66-oE1J29fp7auUv75vVB-q2a2pjfYRcpCSQPsTboa8FiyWQHVaybiCkGYWegVDdfx71Mo7oL1U0VqnVje9JI6JlfuQPhDsJJDPMvFcPs7DgkvZMrpL08TEp7Ge5xK2TViSBe0bCxwwJLDVTkJvT8KJepYKWk3DZZUZH9ybky-CZakh7_ejmDAPxrP1fMhoJIBcbpqcKMsTKdmsNMGOWsrU8Zhd1NXLruOTWK-V748qElV9XvBcq6NBBpgxriXarIr0RD6OFGsqvI3MQFDEAgqhEQ8JIA
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="courseData"
+
+{
+  "courseTitle": "maths",
+  "courseDescription": "Deep dive into React hooks, context, and performance.",
+  "courseThumbnail": "https://example.com/thumbnails/advanced-react.png",
+  "coursePrice": 59.99,
+  "discount": 10,
+  "educator": "user_12345",
+  "courseContent": [
+    {
+      "chapterId": "ch1",
+      "chapterOrder": 1,
+      "chapterTitle": "React Hooks Overview",
+      "chapterContent": [
+        {
+          "lectureId": "lec1",
+          "lectureTitle": "Introduction to Hooks",
+          "lectureDuration": 600,
+          "lectureUrl": "https://www.youtube.com/watch?v=dpw9EHDh2bM",
+          "isPreviewFree": true,
+          "lectureOrder": 1
+        }
+      ]
+    }
+  ]
+}
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="image"; filename="logo.jpg"
+Content-Type: image/jpeg
+
+< ./src/assets/logo.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+
+###   
+POST https://4fmlb4jc-5000.inc1.devtunnels.ms/api/user/purchase
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTU0MDAxNDQsImZ2YSI6Wzc3NiwtMV0sImlhdCI6MTc1NTQwMDA4NCwiaXNzIjoiaHR0cHM6Ly9jYXN1YWwtZG9nZmlzaC04Mi5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTU0MDAwNzQsInNpZCI6InNlc3NfMzFOOTdBdnZXdmJ1SEdjSVBpcUF3NjdlVGpCIiwic3ViIjoidXNlcl8zMGpaNEt4RXRGUlpFb1hQbFlrMVNwMmt1SWciLCJ2IjoyfQ.pKuN38FicBmWzSgrjp17cA8rw_6lzUJH2SgbixCefdmkKfO8wwdAqocz6DZDYsiloghqTvx77dMmwYOVJK5C6vPQmxEDjFnHgdX9T7CUpL_J_GqPnfPJPq_Oma_zMKhQycqFtHSFZFNPQWSvSw4FAVWHQyUnNdKS2qGGiaAb2hou9YlhGtSTnRl4U-2m7VPUiB5DFgn15gvv5Ih8wxe_n3i8KnGUIXx7dcvPHYrRgft7uEMiWw6tV4-ojwwuLOxNDRQQdBk6aGwhHXxGsY-_fFCZT9eLFLyFoI_LYSxtEzRFfV4u-_r-xyLdyhUE4O2TeN12jhmS9MBDjnOomif3Tg
+Content-Type: application/json
+Accept: application/json
+
+{
+  "courseId":"689f56aabe2e8b3ab2b0f41b"
+}
+
+###   
+GET https://spoken-english-lms-backend.vercel.app/api/user/enrolled-courses
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGQxVnlQZ2NiYXBXT0VYWUJsQ2c2emhpcVkiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjUxNzMiLCJleHAiOjE3NTU0MDU1MjAsImZ2YSI6Wzg2NiwtMV0sImlhdCI6MTc1NTQwNTQ2MCwiaXNzIjoiaHR0cHM6Ly9jYXN1YWwtZG9nZmlzaC04Mi5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTU0MDU0NTAsInNpZCI6InNlc3NfMzFOOTdBdnZXdmJ1SEdjSVBpcUF3NjdlVGpCIiwic3ViIjoidXNlcl8zMGpaNEt4RXRGUlpFb1hQbFlrMVNwMmt1SWciLCJ2IjoyfQ.Tn6ayl-zt1fjljIWj1XXJdIJ4HvUu8JiBgqV-46pLCAKsr0Ltgr8pWHvAI8aNjeX5B_540DIyFOoACcwqoKGnnQSddIzjN0TzVdXV6zahLQIX-nEQdOM6OJXx3srUHnsODZnZ7RSI9_HwvEEYDMAPcz3xgvivwHWeXqtp1yEThGGne-iclEz2l8EzkzI6x_MCndsYhd0bxlD13SweDF9g4NMSGlNgUpIfqlxg6TIYItJn7X8bFD1JwwBWdcZei1HufN2p5ynB55a0nKc-15wejk9NnyIHdFSPK95KzrgyLgYwwNBO3x995d9ZLFCak-PqjQP7TsOaGFhtdnZ2Tb4og
+Content-Type: application/json
+Accept: application/json
