@@ -1,10 +1,11 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   Navigate,
   Route,
   BrowserRouter as Router,
   Routes,
 } from "react-router-dom";
+import EnrolledStudents from "./components/admin/EnrolledStudents";
 import SignInModal from "./components/auth/SignInModal";
 import SignUpModal from "./components/auth/SignUpModal";
 import { AuthProvider, useAuth } from "./components/context/AuthContext";
@@ -18,40 +19,62 @@ import Footer from "./components/home/Footer";
 import Hero from "./components/home/Hero";
 import Navbar from "./components/home/Navbar";
 import Testimonials from "./components/home/Testimonials";
-import VideoStreamingPage from "./components/video/VideoStreamingPage"
+import VideoStreamingPage from "./components/video/VideoStreamingPage";
+import Dashboard from "./components/admin/Dashboard";
+import MyCourses from "./components/admin/MyCources";
+import CommingSoon from "./components/admin/CommingSoon";
 
-import SignIn from "./components/auth/SignInModal";
-import SignUp from "./components/auth/SignUpModal";
+// Protected Route Component
 const ProtectedRoute = ({ children, role }) => {
-  const { user } = useAuth();
-
-  if (!user) {
-    return <Navigate to="/" />;
+  const { user, loading } = useAuth();
+  
+  // Show loading spinner while checking authentication
+  if (loading) {
+    return <div className="min-h-screen flex items-center justify-center">Loading...</div>;
   }
 
+  // Redirect to home if not authenticated
+  if (!user) {
+    return <Navigate to="/" replace />;
+  }
+
+  // Redirect to home if user doesn't have required role
   if (role && user.role !== role) {
-    return <Navigate to="/" />;
+    return <Navigate to="/" replace />;
   }
 
   return children;
 };
 
+// Home Page Component
 const HomePage = () => {
   const [showSignIn, setShowSignIn] = useState(false);
   const [showSignUp, setShowSignUp] = useState(false);
+  const { user } = useAuth();
+
+  // Redirect authenticated users to their dashboard
+  useEffect(() => {
+    if (user) {
+      // You can customize this redirect logic based on your needs
+      if (user.role === 'student') {
+        // Could redirect to student dashboard, but keeping on home for now
+      } else if (user.role === 'educator') {
+        // Could redirect to admin dashboard, but keeping on home for now
+      }
+    }
+  }, [user]);
 
   return (
-    <div className="min-h-screen  bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
       <Navbar setShowSignIn={setShowSignIn} setShowSignUp={setShowSignUp} />
       <Hero />
       <Features />
       <AboutUs />
-
-      {/* <CourseContent /> */}
       <Testimonials />
       <CTA />
       <Footer />
 
+      {/* Authentication Modals */}
       <SignInModal
         isOpen={showSignIn}
         onClose={() => setShowSignIn(false)}
@@ -73,12 +96,48 @@ const HomePage = () => {
   );
 };
 
+// Sign In Page Component
+const SignInPage = () => {
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
+      <SignInModal 
+        routing="path" 
+        path="/sign-in" 
+        signUpUrl="/sign-up"
+        isOpen={true}
+        onClose={() => {}}
+      />
+    </div>
+  );
+};
+
+// Sign Up Page Component  
+const SignUpPage = () => {
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
+      <SignUpModal 
+        routing="path" 
+        path="/sign-up" 
+        signInUrl="/sign-in"
+        isOpen={true}
+        onClose={() => {}}
+      />
+    </div>
+  );
+};
+
+// Main App Component
 function App() {
   return (
     <AuthProvider>
       <Router>
         <Routes>
+          {/* Public Routes */}
           <Route path="/" element={<HomePage />} />
+          <Route path="/sign-in" element={<SignInPage />} />
+          <Route path="/sign-up" element={<SignUpPage />} />
+          
+          {/* Protected Student Routes */}
           <Route
             path="/dashboard/student"
             element={
@@ -87,40 +146,66 @@ function App() {
               </ProtectedRoute>
             }
           />
-          {/* <Route
+          
+          {/* Protected Admin/Educator Routes */}
+          <Route
             path="/dashboard/admin"
             element={
-              <ProtectedRoute role="admin">
+              <ProtectedRoute role="educator">
                 <AdminDashboard />
               </ProtectedRoute>
             }
+          >
+              <Route path="enrolled-students" element={<EnrolledStudents />} />
+              <Route path="dashboard" element={<Dashboard />} />
+              <Route path="mycourses" element={<MyCourses />} />
+              <Route path="commingsoon" element={<CommingSoon />} />
+
+          </Route>
+
+
+          
+          {/* <Route
+            path="/enrolled-students"
+            element={
+              <ProtectedRoute role="educator">
+                <EnrolledStudents />
+              </ProtectedRoute>
+            }
           /> */}
+          
+          {/* Protected General Routes (any authenticated user) */}
           <Route
-            path="/sign-in"
+            path="/payments"
             element={
-              <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
-                <SignIn routing="path" path="/sign-in" signUpUrl="/sign-up" />
-              </div>
+              <ProtectedRoute>
+                <Payment />
+              </ProtectedRoute>
             }
           />
+          
           <Route
-            path="/sign-up"
+            path="/course-player"
             element={
-              <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
-                <SignUp routing="path" path="/sign-up" signInUrl="/sign-in" />
-              </div>
+              <ProtectedRoute>
+                <VideoStreamingPage />
+              </ProtectedRoute>
             }
           />
-          <Route path="/payments" element={<Payment />} />
-          <Route path="/course-player" element={<VideoStreamingPage  />} />
-          <Route
-            path="/dashboard/admin"
+          
+          {/* Catch-all route for 404 */}
+          <Route 
+            path="*" 
             element={
-              // <ProtectedRoute role="admin">
-              <AdminDashboard />
-              // </ProtectedRoute>
-            }
-          />{" "}
+              <div className="min-h-screen flex items-center justify-center bg-slate-50">
+                <div className="text-center">
+                  <h1 className="text-4xl font-bold text-gray-800 mb-4">404</h1>
+                  <p className="text-gray-600 mb-4">Page not found</p>
+                  <a href="/" className="text-blue-600 hover:underline">Go back home</a>
+                </div>
+              </div>
+            } 
+          />
         </Routes>
       </Router>
     </AuthProvider>

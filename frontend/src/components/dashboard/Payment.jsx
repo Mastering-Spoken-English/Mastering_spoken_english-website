@@ -4,6 +4,8 @@ import { useLocation } from "react-router-dom";
 
 const Payment = () => {
   const location = useLocation();
+  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
+
   const courseData = location.state; // This gets the course data you passed via navigate
   console.log(courseData);
   const handlePayment = async () => {
@@ -11,7 +13,7 @@ const Payment = () => {
       // Step 1: Create order with course ID
       const token = localStorage.getItem("token");
       const orderResponse = await fetch(
-        "https://4fmlb4jc-5000.inc1.devtunnels.ms/api/user/purchase",
+        `${API_BASE_URL}/api/user/purchase`,
         {
           method: "POST",
           headers: {
@@ -56,7 +58,7 @@ const Payment = () => {
           try {
             const token = localStorage.getItem("token");
             const verifyResponse = await fetch(
-              "https://4fmlb4jc-5000.inc1.devtunnels.ms/api/user/purchase/verify",
+              `${API_BASE_URL}/api/user/purchase/verify`,
               {
                 method: "POST",
                 headers: {

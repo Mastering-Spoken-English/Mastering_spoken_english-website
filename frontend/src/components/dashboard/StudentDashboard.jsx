@@ -11,6 +11,8 @@ const StudentDashboard = () => {
   const [showEnrolled, setShowEnrolled] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
+
 
   const navigate = useNavigate();
 
@@ -21,7 +23,7 @@ const StudentDashboard = () => {
         const token = localStorage.getItem("token");
 
         const userDet = await fetch(
-          "https://spoken-english-lms-backend.vercel.app/api/user/data",
+          `${API_BASE_URL}/api/user/data`,
           {
             method: "GET",
             headers: {
@@ -50,7 +52,7 @@ const StudentDashboard = () => {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "https://spoken-english-lms-backend.vercel.app/api/course/all",
+          `${API_BASE_URL}/api/course/all`,
           {
             method: "GET",
             headers: {
@@ -85,7 +87,7 @@ const StudentDashboard = () => {
         let token = localStorage.getItem("token");
 
         const response = await fetch(
-          "https://spoken-english-lms-backend.vercel.app/api/user/enrolled-courses",
+          `${API_BASE_URL}/api/user/enrolled-courses`,
           {
             method: "GET",
             headers: {

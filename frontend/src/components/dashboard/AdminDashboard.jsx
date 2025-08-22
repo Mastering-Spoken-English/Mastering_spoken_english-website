@@ -1,60 +1,30 @@
-import React, { useState } from "react";
-import OverviewTab from "./OverviewTab";
-import Payouts from "./Payouts";
-import Purchases from "./Purchases";
-import ReferralManager from "./ReferralManager";
-import Settings from "./Settings";
+// components/layout/AdminLayout.js
+import React from "react";
+import { Outlet } from "react-router-dom";
+import AdminSidebar from "../admin/adminSidebar";
 
-const AdminDashboard = () => {
-  const [activeTab, setActiveTab] = useState("overview");
-
-  const tabs = [
-    { id: "overview", label: "Overview" },
-    { id: "referral", label: "Referral Manager" },
-    { id: "payouts", label: "Payouts" },
-    { id: "purchases", label: "Purchases" },
-    { id: "settings", label: "Settings" },
-  ];
-
+const AdminLayout = () => {
   return (
-    <div className="min-h-screen bg-slate-50 py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white rounded-3xl shadow-xl overflow-hidden">
-          <div className="p-6 border-b border-slate-200">
-            <h1 className="text-3xl font-bold text-slate-800">
-              Admin Dashboard
-            </h1>
-          </div>
+    <div className="flex h-screen bg-gray-100">
+      {/* Sidebar - Always visible */}
+      <AdminSidebar />
 
-          <div className="border-b border-slate-200">
-            <div className="flex overflow-x-auto">
-              {tabs.map((tab) => (
-                <button
-                  key={tab.id}
-                  className={`px-6 py-4 font-medium text-sm transition-colors ${
-                    activeTab === tab.id
-                      ? "text-blue-600 border-b-2 border-blue-600"
-                      : "text-slate-600 hover:text-slate-900"
-                  }`}
-                  onClick={() => setActiveTab(tab.id)}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-          </div>
+      {/* Main Content Area */}
+      <div className="flex-1 flex flex-col overflow-hidden">
+        {/* Header */}
+        <header className="bg-white shadow-sm border-b border-gray-200 px-6 py-4">
+          <h1 className="text-2xl font-semibold text-gray-800">
+            Admin Dashboard
+          </h1>
+        </header>
 
-          <div className="p-6">
-            {activeTab === "overview" && <OverviewTab />}
-            {activeTab === "referral" && <ReferralManager />}
-            {activeTab === "payouts" && <Payouts />}
-            {activeTab === "purchases" && <Purchases />}
-            {activeTab === "settings" && <Settings />}
-          </div>
-        </div>
+        {/* Dynamic Content Area - This is where child components render */}
+        <main className="flex-1 overflow-x-hidden overflow-y-auto bg-gray-50 p-6">
+          <Outlet /> {/* This renders the child routes */}
+        </main>
       </div>
     </div>
   );
 };
 
-export default AdminDashboard;
+export default AdminLayout;
